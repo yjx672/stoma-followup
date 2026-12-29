@@ -1,0 +1,59 @@
+:root {
+  --font-base: 16px;
+  --btn-min-h: 44px;
+  --color-primary: #0f7b6c;
+  --color-bg: #f3f7f5;
+  --color-text: #1f2933;
+  --color-muted: #63747b;
+}
+
+html {
+  font-size: var(--font-base);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+img {
+  max-width: 100%;
+}
+
+.van-button {
+  min-height: var(--btn-min-h);
+}
+
+.page {
+  padding: 16px;
+  padding-bottom: 84px;
+}
+
+.card {
+  padding: 16px;
+  margin-bottom: 14px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(27, 67, 56, 0.05);
+}
+
+.disclaimer {
+  padding: 10px 12px;
+  margin: 12px 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #7a5b18;
+  background: #fff8e8;
+  border: 1px solid #f1dfb6;
+  border-radius: 8px;
+}

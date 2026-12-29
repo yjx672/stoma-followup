@@ -6,4 +6,10 @@ dist/
 *.iml
 *.log
 .env
+.env.*
+!.env.example
 application-local.yml
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
