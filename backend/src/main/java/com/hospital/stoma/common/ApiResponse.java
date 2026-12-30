@@ -1,7 +1,7 @@
 package com.hospital.stoma.common;
 
 /**
- * 统一响应体骨架：后续接口统一返回 code / message / data。
+ * 统一响应体：{code, message, data}，成功 code=200。
  */
 public class ApiResponse<T> {
 
@@ -19,11 +19,19 @@ public class ApiResponse<T> {
     }
 
     public static <T> ApiResponse<T> success(T data) {
-        return new ApiResponse<>(0, "ok", data);
+        return new ApiResponse<>(ErrorCode.OK, "操作成功", data);
+    }
+
+    public static <T> ApiResponse<T> success(String message, T data) {
+        return new ApiResponse<>(ErrorCode.OK, message, data);
     }
 
     public static <T> ApiResponse<T> failure(int code, String message) {
         return new ApiResponse<>(code, message, null);
+    }
+
+    public static <T> ApiResponse<T> failure(int code, String message, T data) {
+        return new ApiResponse<>(code, message, data);
     }
 
     public int getCode() {

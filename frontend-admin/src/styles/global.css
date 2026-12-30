@@ -1,13 +1,57 @@
-* {
-  box-sizing: border-box;
+:root {
+  --brand: #1677ff;
+  --brand-dark: #0f5fd6;
+  --brand-soft: #eef5ff;
+  --medical: #0e9f8a;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --danger: #e5484d;
+  --warning: #d97706;
+  --success: #12a150;
+  --radius: 12px;
 }
-
-html,
-body,
-#app {
-  margin: 0;
-  min-height: 100vh;
-  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
-  color: #1f2933;
-  background: #f4f7f9;
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
 }
+a { color: var(--brand); text-decoration: none; }
+.page { padding: 20px 24px 28px; }
+.page-card {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+  border: 1px solid #edf1f7;
+}
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.page-title { font-size: 20px; font-weight: 700; margin: 0 0 4px; color: #111827; }
+.page-desc { color: var(--muted); font-size: 13px; margin: 0; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+.toolbar .spacer { flex: 1; }
+.toolbar .el-input, .toolbar .el-select { width: 220px; }
+.muted { color: var(--muted); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.pre-line { white-space: pre-line; line-height: 1.7; }
+.fade-enter-active, .fade-leave-active { transition: opacity .18s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; }
+.el-table { border-radius: 10px; }
+.el-table th.el-table__cell { background: #f7f9fc !important; color: #374151; font-weight: 600; }
+.el-button { border-radius: 8px; }
+.el-input__wrapper, .el-textarea__inner, .el-select__wrapper { border-radius: 8px; }
+.el-dialog { border-radius: 14px; }
+.el-card { border-radius: 12px; }
+.status-tag { text-transform: none; }
+.danger-text { color: var(--danger); }
+.success-text { color: var(--success); }
+.warning-text { color: var(--warning); }
+.empty-hint { padding: 32px; text-align: center; color: var(--muted); }
+.kv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
+.kv-item { font-size: 13px; line-height: 1.6; }
+.kv-item .k { color: var(--muted); margin-right: 6px; }

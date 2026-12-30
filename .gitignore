@@ -13,3 +13,4 @@ application-local.yml
 Thumbs.db
 __pycache__/
 *.pyc
+backend/data/
